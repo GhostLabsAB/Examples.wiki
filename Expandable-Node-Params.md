@@ -1,6 +1,7 @@
-Expandable node params is a list value pairs that the adapter will populate for every processed message. 
+Expandable node params is a list of value pairs that the adapter will populate for every processed message. 
 
-The list of params will be passed with the message and can be used later on in other adapter configurations or in message routing
+This list will be passed with the message and can be used later on in other adapter configurations or in message routing
+Please note that the message content is not affected.
 
 Example:
 ```C#
