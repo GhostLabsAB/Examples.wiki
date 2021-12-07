@@ -58,6 +58,10 @@ Sets a max length of a string.
 ```
 This will obscure a text field hiding its characters. Should be used on password fields.
 ```
+* Multiline
+```
+This attribute will enable multi line text fields. Visible lines can be between 1 and 10.
+```
 * OtherPropertyEnabled, OtherPropertyDisabled
 ```
 A list of other properties that will be enabled/disabled when this property changes value. 
@@ -99,4 +103,22 @@ Example of a Property
 [SampleValues(@"C:\Local\Folder", @"X:\Mapped\Folder", @"\\Server\Shared\Folder")]
 [PropertyOrder(10)]
 public string Path { get; set; }
+```
+
+List of available custom editors
+* FolderBrowser Dialog
+```
+[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.FolderBrowserUITypeEditor", "System.Drawing.Design.UITypeEditor")]
+[TypeConverter("GhostNodes.Win.AdapterUIEditors.UIEditors.FolderBrowserTypeConverter")]
+```
+
+* DateTime DropDown
+```
+[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.DateTimeUITypeEditor", "System.Drawing.Design.UITypeEditor")]
+```
+
+* StringDictionary DropDown
+```
+[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.StringDictionaryUITypeEditor", "System.Drawing.Design.UITypeEditor)")]
+[TypeConverter("GhostNodes.Win.AdapterUIEditors.UIEditors.StringDictionaryConverter")]
 ```
