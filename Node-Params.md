@@ -98,14 +98,14 @@ Example of a Property
 [DisplayName("Path")]
 [Description("Path to a local folder or a network share where files will be read from.")]
 [Category("Mandatory"), DefaultValue(""), AcceptDefaultValue(false)]
-[EditorAttribute("GhostNodes.Win.AdapterUIEditors.UIEditors.FolderBrowserUITypeEditor", "System.Drawing.Design.UITypeEditor)")]
+[EditorAttribute("GhostNodes.Win.AdapterUIEditors.UIEditors.FolderBrowserUITypeEditor", "System.Drawing.Design.UITypeEditor")]
 [TypeConverter("GhostNodes.Win.AdapterUIEditors.UIEditors.FolderBrowserTypeConverter")]
 [SampleValues(@"C:\Local\Folder", @"X:\Mapped\Folder", @"\\Server\Shared\Folder")]
 [PropertyOrder(10)]
 public string Path { get; set; }
 ```
 
-List of available custom editors
+### List of available custom editors
 * FolderBrowser Dialog
 ```
 [Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.FolderBrowserUITypeEditor", "System.Drawing.Design.UITypeEditor")]
@@ -119,6 +119,16 @@ List of available custom editors
 
 * StringDictionary DropDown
 ```
-[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.StringDictionaryUITypeEditor", "System.Drawing.Design.UITypeEditor)")]
+[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.StringDictionaryUITypeEditor", "System.Drawing.Design.UITypeEditor")]
 [TypeConverter("GhostNodes.Win.AdapterUIEditors.UIEditors.StringDictionaryConverter")]
 ```
+* TextEncoding DropDown
+```
+[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.TextEncodingUITypeEditor", "System.Drawing.Design.UITypeEditor")]
+```
+* CodeEditor Dialog
+```
+[Editor("GhostNodes.Win.AdapterUIEditors.UIEditors.CodeEditor.CodeEditorUITypeEditor", "System.Drawing.Design.UITypeEditor")]
+[TypeConverter("GhostNodes.Win.AdapterUIEditors.UIEditors.CodeEditor.CodeEditorTypeConverter")]
+```
+
