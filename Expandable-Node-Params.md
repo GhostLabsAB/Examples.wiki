@@ -24,6 +24,7 @@ There are also a number of built-in expandable-params that can be used while con
 Pattern                          Expands to
 =============================    ===============================
 %guid%                        -> Guid.NewGuid() 
+%guid64%                      -> Guid64.NextId().ToString()
 %NewLine%                     -> Environment.NewLine 
 %MachineName%                 -> Environment.MachineName 
 %DateTimeFormat:{format}%     -> DateTime.Now.ToString({format}) 
